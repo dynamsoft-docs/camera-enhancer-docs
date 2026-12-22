@@ -1,0 +1,35 @@
+---
+layout: null
+sitemap: false
+---
+
+# Camera Enhancer - Shared Concepts (v4.x)
+
+> This Layer URL: https://www.dynamsoft.com/camera-enhancer/docs/core/
+
+This documentation covers Dynamsoft Camera Enhancer v4.x. It holds the concepts that the web and mobile editions share: features, enumerations, license activation, and support contacts.
+
+**Editions:**
+- JavaScript: https://www.dynamsoft.com/camera-enhancer/docs/web/
+- Android: https://www.dynamsoft.com/camera-enhancer/docs/mobile/programming/android/api-reference.html
+- iOS: https://www.dynamsoft.com/camera-enhancer/docs/mobile/programming/ios/api-reference.html
+
+## LLM Guidance
+
+- Dynamsoft Camera Enhancer controls the camera and keeps a video buffer that other Dynamsoft products read frames from.
+- The video buffer implements the Image Source Adapter, the standard input interface of Dynamsoft Capture Vision.
+- Enhanced features, such as frame filtering, enhanced focus, auto zoom, and smart torch, require a valid license. Regular camera control and the video buffer are free.
+- Some Android and iOS names and values on the enumeration pages of this layer are old. If the mobile layer has a page for an enumeration, use that page. For ErrorCode and VideoFrameQuality, the current Objective-C constants start with `DSError` and `DSFrameQuality`, such as `DSErrorLicenseInvalid` and `DSFrameQualityHIGH`.
+
+## Related Layers
+
+**Camera Enhancer APIs:**
+- Mobile Editions: https://www.dynamsoft.com/camera-enhancer/docs/mobile/llms.txt
+
+**Dynamsoft Capture Vision:**
+- Core Concepts & Parameters: https://www.dynamsoft.com/capture-vision/docs/core/llms.txt
+
+## Pages
+
+{% for article in site.pages %}{% if article.title and article.url != '/search.html' %}{% unless article.ignore or article.url contains '/parameters/' or article.url == '/enums/enum-1.html' %}- [{{article.title}}](https://www.dynamsoft.com{{ article.url | relative_url | replace: '.html', '.md' }}): {{ article.description }}{% endunless %}{% endif %}
+{% endfor %}
