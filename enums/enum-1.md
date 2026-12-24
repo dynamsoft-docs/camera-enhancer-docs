@@ -30,13 +30,13 @@ permalink: /enums/enum-1.html
 |-----------------------|-------|-------------|
 | `TORCH_STATE_OFF` | 0 | Turn off torch. |
 | `TORCH_STATE_ON` | 1 | Turn on torch. |
-| `TORCH_STATE_AUTO` | 2 | Auto turn on/off torch. |
+| `TORCH_STATE_AUTO` | 2 | Turn the torch on or off automatically. |
 
 ## Resolution
 
 | Member (Android & iOS) | Value | Description |
 |------------------------|-------|-------------|
-| `RESOLUTION_AUTO` | 0 | Set resolution auto. |
+| `RESOLUTION_AUTO` | 0 | Set the resolution automatically. |
 | `RESOLUTION_480P` | 1 | Set resolution at 480p. |
 | `RESOLUTION_720P` | 2 | Set resolution at 720p. |
 | `RESOLUTION_1080P` | 3 | Set resolution at 1080p. |
@@ -92,16 +92,16 @@ permalink: /enums/enum-1.html
 | `DCE_NOT_FOUND_FILE` | -10004 | File is not found. |
 | `DCE_FILE_FORMAT_ERROR` | -10005 | File format error. |
 | `DCE_LICENSEKEY_NOT_MATCHED` | -10043 | The license key does not match the license content. |
-| `DCE_REQUEST_FAILED` | -10044 | The license key does not match the license content. |
+| `DCE_REQUEST_FAILED` | -10044 | Failed to request the license content. |
 | `DM_NO_LICENSE` | -20000 | There is no license specified. |
 | `DM_HANDSHAKE_CODE_INVALID` | -20001 | Handshake code is invalid. |
 | `DM_LICENSE_BUFFER_FAILED` | -20002 | Failed to read or write license buffer. |
 | `DM_LICENSE_SYNC_FAILED` | -20003 | Failed to synchronize license info with Dynamsoft License Server. |
 | `DM_DEVICE_NOT_MATCH` | -20004 | Device does not match with license buffer. |
 | `DM_BIND_DEVICE_FAILED` | -20005 | Failed to bind device. |
-| `DM_LICENSE_INTERFACE_CONFLICT` | -20006 | Interface InitLicense can not be used together with other license initiation interfaces. |
+| `DM_LICENSE_INTERFACE_CONFLICT` | -20006 | Interface InitLicense cannot be used together with other license initiation interfaces. |
 | `DM_LICENSE_CLIENT_DLL_MISSING` | -20007 | The license client dll is missing. |
 | `DM_INSTANCE_COUNT_OVER_LIMITED` | -20008 | The number of instances used has exceeded the limit. |
 | `DM_LICENSE_INIT_SEQUENCE_FAILED` | -20009 | Interface InitLicense has to be called before creating any SDK objects. |
 | `DM_TRIAL_LICENSE` | -20010 | Using a trial license. |
-| `DM_FAILED_TO_REACH_DLS` | -20200 | Fail to connect to Dynamsoft License Server. |
+| `DM_FAILED_TO_REACH_DLS` | -20200 | Failed to connect to Dynamsoft License Server. |

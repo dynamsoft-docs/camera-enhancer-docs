@@ -26,4 +26,4 @@ These pages apply to every edition:
 * [Parameter Reference]({{ site.parameter-reference }}) – settings you can configure.
 * [Enumerations]({{ site.enumerations }}) – camera state, camera position, resolution, frame quality and other enums.
 * [License Activation]({{ site.license_activation }}License.html)
-* [Trouble Shooting]({{ site.faq }})
+* [Troubleshooting]({{ site.faq }})

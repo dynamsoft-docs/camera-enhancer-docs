@@ -28,6 +28,6 @@ breadcrumbText: Enumerations Resolution
 | `RESOLUTION_1080P` | `EnumRESOLUTION_1080P` | `EnumRESOLUTION_1080P` | 3 | The resolution will be set to 1080P. |
 | `RESOLUTION_2K` | ---- | ---- | 4 | The resolution will be set to 2K. |
 | `RESOLUTION_4K` | `EnumRESOLUTION_4K` | `EnumRESOLUTION_4K` | 5 | The resolution will be set to 4K. |
-| ---- | `EnumRESOLUTION_HIGH` | `EnumRESOLUTION_HIGH` | 6 | **Deprecated**. The high-level resolution that preset by iOS system. |
-| ---- | `EnumRESOLUTION_MID` | `EnumRESOLUTION_MID` | 7 | **Deprecated**. The mid-level resolution that preset by iOS system. |
-| ---- | `EnumRESOLUTION_LOW` | `EnumRESOLUTION_LOW` | 8 | **Deprecated**. The low-level resolution that preset by iOS system. |
+| ---- | `EnumRESOLUTION_HIGH` | `EnumRESOLUTION_HIGH` | 6 | **Deprecated**. The high-level resolution that is preset by the iOS system. |
+| ---- | `EnumRESOLUTION_MID` | `EnumRESOLUTION_MID` | 7 | **Deprecated**. The mid-level resolution that is preset by the iOS system. |
+| ---- | `EnumRESOLUTION_LOW` | `EnumRESOLUTION_LOW` | 8 | **Deprecated**. The low-level resolution that is preset by the iOS system. |

@@ -54,7 +54,7 @@ typedef NS_ENUM(NSInteger, DSDrawingItemState) {
 ```
 >
 ```swift
-public enum EnumDrawingItemState : Int{
+public enum DrawingItemState : Int{
    /**
     * The state of the DrawingItem is the default state.
     */
