@@ -41,7 +41,7 @@ public @interface EnumDrawingItemState {
 ```
 >
 ```objc
-typedef NS_ENUM(NSInteger, DSDrawingItemState) {
+typedef NS_ENUM(NSUInteger, DSDrawingItemState) {
    /**
     * The state of the DrawingItem is the default state.
     */
@@ -54,14 +54,14 @@ typedef NS_ENUM(NSInteger, DSDrawingItemState) {
 ```
 >
 ```swift
-public enum DrawingItemState : Int{
+public enum DrawingItemState : UInt{
    /**
     * The state of the DrawingItem is the default state.
     */
-   default = 1
+   case `default` = 1
    /**
     * The state of the DrawingItem is selected.
     */
-   selected = 2
+   case selected = 2
 }
 ```

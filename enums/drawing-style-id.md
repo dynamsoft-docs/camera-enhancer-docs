@@ -40,22 +40,22 @@ typedef NS_ENUM(NSUInteger, DSDrawingStyleId) {
 ```
 >
 ```swift
-public enum DrawingStyleId : Int{
+public enum DrawingStyleId : UInt{
     /**A preset DrawingStyle with blue stroke colour and no fill colour.*/
-    blueStroke = 1
+    case blueStroke = 1
     /**A preset DrawingStyle with green stroke colour and no fill colour.*/
-    greenStroke = 2
+    case greenStroke = 2
     /**A preset DrawingStyle with orange stroke colour and no fill colour.*/
-    orangeStroke = 3
+    case orangeStroke = 3
     /**A preset DrawingStyle with yellow stroke colour and no fill colour.*/
-    yellowStroke = 4
+    case yellowStroke = 4
     /**A preset DrawingStyle with blue stroke colour and fill colour.*/
-    blueStrokeFill = 5
+    case blueStrokeFill = 5
     /**A preset DrawingStyle with green stroke colour and fill colour.*/
-    greenStrokeFill = 6
+    case greenStrokeFill = 6
     /**A preset DrawingStyle with orange stroke colour and fill colour.*/
-    orangeStrokeFill = 7
+    case orangeStrokeFill = 7
     /**A preset DrawingStyle with yellow stroke colour and fill colour.*/
-    yellowStrokeFill = 8
+    case yellowStrokeFill = 8
 }
 ```

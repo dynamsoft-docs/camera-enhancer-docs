@@ -55,17 +55,17 @@ typedef NS_ENUM(NSInteger, DSCameraPosition) {
 ```swift
 public enum CameraPosition : Int{
    /** The back-facing camera. */
-   back = 0
+   case back = 0
    /** The front-facing camera. */
-   front = 1
+   case front = 1
    /**
      * The back-facing ultra-wide-angle camera. It is an ultra-wide-angle camera for macro-distance capturing.
      */
-   backUltraWide = 2
+   case backUltraWide = 2
    /**
      * A back-facing virtual camera. It is a virtual camera that can switch between the wide-angle camera and the ultra-wide-angle camera automatically.
      * Supported devices include: iPhone 13 Pro, iPhone 13 Pro Max, iPhone 14 Pro, iPhone 14 Pro Max, iPhone 15 Pro, iPhone 15 Pro Max.
      * */
-   backDualWideAuto = 3
+   case backDualWideAuto = 3
 }
 ```

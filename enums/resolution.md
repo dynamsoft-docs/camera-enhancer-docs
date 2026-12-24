@@ -75,26 +75,26 @@ public enum Resolution : Int{
    /**
     * Set the video streaming to the auto selected resolution.
     */
-   auto = 0
+   case resolutionAuto = 0
    /**
     * Set the video streaming to the 480P resolution.
     */
-   480P = 1
+   case resolution480P = 1
    /**
     * Set the video streaming to the 720P resolution.
     */
-   720P = 2
+   case resolution720P = 2
    /**
     * Set the video streaming to the 1080P resolution.
     */
-   1080P = 3
+   case resolution1080P = 3
    /**
     * Set the video streaming to the 4K resolution.
     */
-   4K = 4
+   case resolution4K = 4
    /**
     * The maximum supported resolution. Commonly used for photo capturing.
     */
-   max = 5
+   case resolutionMax = 5
 }
 ```

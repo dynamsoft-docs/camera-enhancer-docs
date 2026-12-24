@@ -48,10 +48,10 @@ public enum FocusMode : Int{
    /**
     * Lock the focal length.
     */
-   locked           =   0
+   case locked           = 0
    /**
     * Enable the continuous auto-focus.
     */
-   continuousAuto     =   1
+   case continuousAuto     = 1
 }
 ```

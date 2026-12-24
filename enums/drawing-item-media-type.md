@@ -58,7 +58,7 @@ public @interface EnumDrawingItemMediaType {
 ```
 >
 ```objc
-typedef NS_ENUM(NSInteger, DSDrawingItemMediaType) {
+typedef NS_ENUM(NSUInteger, DSDrawingItemMediaType) {
    /**
     * The media type of the DrawingItem is rectangle.
     */
@@ -83,26 +83,26 @@ typedef NS_ENUM(NSInteger, DSDrawingItemMediaType) {
 ```
 >
 ```swift
-public enum DrawingItemMediaType : Int{
+public enum DrawingItemMediaType : UInt{
    /**
     * The media type of the DrawingItem is rectangle.
     */
-   rectangle = 1
+   case rectangle = 1
    /**
     * The media type of the DrawingItem is quadrilateral.
     */
-   quadrilateral = 2
+   case quadrilateral = 2
    /**
     * The media type of the DrawingItem is text.
     */
-   text = 4
+   case text = 4
    /**
     * The media type of the DrawingItem is line.
     */
-   line = 8
+   case line = 8
    /**
     * The media type of the DrawingItem is arc.
     */
-   arc = 16
+   case arc = 16
 }
 ```

@@ -31,7 +31,7 @@ public @interface EnumCoordinateBase {
 ```
 >
 ```objc
-typedef NS_ENUM(NSInteger, DSCoordinateBase) {
+typedef NS_ENUM(NSUInteger, DSCoordinateBase) {
    /**
     * Image coordinate.
     */
@@ -44,14 +44,14 @@ typedef NS_ENUM(NSInteger, DSCoordinateBase) {
 ```
 >
 ```swift
-public enum CoordinateBase : Int{
+public enum CoordinateBase : UInt{
    /**
     * Image coordinate.
     */
-   image = 0
+   case image = 0
    /**
     * View coordinate.
     */
-   view = 1
+   case view = 1
 }
 ```

@@ -86,30 +86,32 @@ typedef NS_OPTIONS(NSUInteger, DSEnhancedFeature)
 ```
 >
 ```swift
-public enum EnhancedFeature : UInt{
+public struct EnhancedFeature : OptionSet {
+   public let rawValue: UInt
+   public init(rawValue: UInt)
    /**
     * Enable frame filter feature of the camera enhancer to filter out the low-quality frames.
     */
-   frameFilter = 0X01
+   public static let frameFilter: EnhancedFeature  // 1 << 0
    /**
     * Enable sensor control to filter out all the frames when the device is shaking.
     */
-   sensorControl = 0X02
+   public static let sensorControl: EnhancedFeature  // 1 << 1
    /**
     * Enhanced focus helps low-end devices on focusing.
     */
-   enhancedFocus = 0X04
+   public static let enhancedFocus: EnhancedFeature  // 1 << 2
    /**
     * Enable the camera zoom-in automatically when barcode is far away.
     */
-   autoZoom = 0X08
+   public static let autoZoom: EnhancedFeature  // 1 << 3
    /**
     * Display a torch button when the environment light is low.
     */
-   smartTorch = 0X10
+   public static let smartTorch: EnhancedFeature  // 1 << 4
    /**
     * Enable all the enhanced features.
     */
-   all = UInt.max
+   public static let all: EnhancedFeature  // UInt.max
 }
 ```

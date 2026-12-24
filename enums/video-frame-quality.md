@@ -61,11 +61,11 @@ typedef NS_ENUM(NSInteger, DSFrameQuality)
 public enum FrameQuality : Int
 {
    /**The frame quality is measured to be high.*/
-   high,
+   case high
    /**The frame quality is measured to be low.*/
-   low,
+   case low
    /**The frame quality is unknown.*/
-   unknown
+   case unknown
 }
 ```
 >

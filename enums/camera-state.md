@@ -35,7 +35,7 @@ public @interface EnumCameraState {
 ```
 >
 ```objc
-typedef NS_ENUM(NSInteger, DSCameraState)
+typedef NS_ENUM(NSUInteger, DSCameraState)
 {
    /**
     * The camera is opening.
@@ -57,22 +57,22 @@ typedef NS_ENUM(NSInteger, DSCameraState)
 ```
 >
 ```swift
-public enum CameraState : Int{
+public enum CameraState : UInt{
    /**
     * The camera is opening.
     */
-   opening = 0
+   case opening = 0
    /**
     * The camera is opened.
     */
-   opened = 1
+   case opened = 1
    /**
     * The camera is closing.
     */
-   closing = 2
+   case closing = 2
    /**
     * The camera is closed.
     */
-   closed = 3
+   case closed = 3
 }
 ```
