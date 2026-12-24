@@ -15,7 +15,7 @@ The `HardwareUtil` is an Android enumeration that stores the device level.
 
 **Related APIs**
 
-- [`getDeviceLevel`]({{site.android}}primary-api/camera.html#getdevicelevel)
+- [`getDeviceLevel`](/camera-enhancer/docs-archive/mobile/programming/android/primary-api/camera.html#getdevicelevel)
 
 ## Declarations
 
