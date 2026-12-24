@@ -24,6 +24,6 @@ These pages apply to every edition:
 
 * [Introduction]({{ site.introduction }}) – main features: video buffer, frame filtering, enhanced focus, auto zoom and more.
 * [Parameter Reference]({{ site.parameter-reference }}) – settings you can configure.
-* [Enumerations]({{ site.enumerations }}) – camera state, camera position, resolution, frame quality and other enums.
+* Enumerations: [CameraState](enums/camera-state.md), [CameraPosition](enums/camera-position.md), [Resolution](enums/resolution.md), [VideoFrameQuality](enums/video-frame-quality.md), [EnhancedFeatures](enums/enhanced-features.md), [FocusMode](enums/focus-mode.md), [CoordinateBase](enums/coordinate-base.md), [DrawingItemMediaType](enums/drawing-item-media-type.md), [DrawingItemState](enums/drawing-item-state.md), [DrawingStyleId](enums/drawing-style-id.md), [ErrorCode](enums/error-code.md).
 * [License Activation]({{ site.license_activation }}License.html)
 * [Troubleshooting]({{ site.faq }})

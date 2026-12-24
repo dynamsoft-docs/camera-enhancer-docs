@@ -10,4 +10,4 @@ noTitleIndex: true
 # Parameters
 
 - [Parameters reference]({{site.reference}})
-- [Enumerations]({{site.enumerations}})
+- [Enumerations for version 2.x]({{site.enumerations}})
