@@ -116,7 +116,7 @@ For iOS users:
     // The "value" and "timescale" will be generated to a CMTime object.
     "iOSExposureTime":{
         "value": 4,
-        "timescale": 2,
+        "timescale": 2
     },
     "iso":30
 }

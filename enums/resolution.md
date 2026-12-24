@@ -54,7 +54,7 @@ typedef NS_ENUM(NSInteger, DSResolution)
     */
    Resolution720P = 2,
    /**
-    * Set the video streaming to the 480P resolution.
+    * Set the video streaming to the 1080P resolution.
     */
    Resolution1080P = 3,
    /**
@@ -79,7 +79,7 @@ public enum Resolution : Int{
     */
    720P = 2
    /**
-    * Set the video streaming to the 480P resolution.
+    * Set the video streaming to the 1080P resolution.
     */
    1080P = 3
    /**

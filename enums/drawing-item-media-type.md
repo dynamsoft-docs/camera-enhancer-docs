@@ -28,7 +28,7 @@ export enum EnumDrawingItemMediaType {
    DIMT_QUADRILATERAL = 2,
    /** The media type of the DrawingItem is text.*/
    DIMT_TEXT = 4,
-   /** The media type of the DrawingItem is arc.
+   /** The media type of the DrawingItem is arc.*/
    DIMT_ARC = 8,
    /** The media type of the DrawingItem is image.*/
    DIMT_IMAGE = 16,
