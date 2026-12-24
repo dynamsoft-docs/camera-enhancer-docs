@@ -35,11 +35,11 @@ typedef NS_ENUM(NSInteger, DSFocusMode){
    /**
     * Lock the focal length.
     */
-   FocusModeLocked           =   1,
+   DSFocusModeLocked         =   0,
    /**
     * Enable the continuous auto-focus.
     */
-   FocusModeContinuousAuto     =   2
+   DSFocusModeContinuousAuto   =   1
 };
 ```
 >
@@ -48,10 +48,10 @@ public enum FocusMode : Int{
    /**
     * Lock the focal length.
     */
-   locked           =   1
+   locked           =   0
    /**
     * Enable the continuous auto-focus.
     */
-   continuousAuto     =   2
+   continuousAuto     =   1
 }
 ```

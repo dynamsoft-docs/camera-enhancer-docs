@@ -39,7 +39,7 @@ export enum EnumEnhancedFeatures {
 >
 ```java
 @Retention(RetentionPolicy.CLASS)
-public @interface EnumEnhancedFeatures {
+public @interface EnumEnhancerFeatures {
    //Enable the Frame filter feature of DCE
    public static final int EF_FRAME_FILTER = 0x01;
    //Enable the sensor control feature of DCE
@@ -47,46 +47,46 @@ public @interface EnumEnhancedFeatures {
    //Enable the camera focus features of DCE
    public static final int EF_ENHANCED_FOCUS = 0x04;
    //Enable the autozoom feature
-   public static final int EF_AUTO_ZOOM = 0x10;
+   public static final int EF_AUTO_ZOOM = 0x08;
    //Enable the smart torch button
-   public static final int EF_SMART_TORCH = 0x20;
+   public static final int EF_SMART_TORCH = 0x10;
    // Enable all.
-   public static final int EF_ALL = 0x3F;
+   public static final int EF_ALL = 0x1F;
 }
 ```
 >
 ```objc
-typedef NS_ENUM(NSInteger, DSEnhancedFeatures)
+typedef NS_OPTIONS(NSUInteger, DSEnhancedFeature)
 {
    /**
     * Enable frame filter feature of the camera enhancer to filter out the low-quality frames.
     */
-   EnhancedFeatureFrameFilter = 0X01,
+   DSEnhancedFeatureFrameFilter = 0X01,
    /**
     * Enable sensor control to filter out all the frames when the device is shaking.
     */
-   EnhancedFeatureSensorControl = 0X02,
+   DSEnhancedFeatureSensorControl = 0X02,
    /**
     * Enhanced focus helps low-end devices on focusing.
     */
-   EnhancedFeatureEnhancedFocus = 0X04,
+   DSEnhancedFeatureEnhancedFocus = 0X04,
    /**
     * Enable the camera zoom-in automatically when barcode is far away.
     */
-   EnhancedFeatureAutoZoom = 0X10,
+   DSEnhancedFeatureAutoZoom = 0X08,
    /**
     * Display a torch button when the environment light is low.
     */
-   EnhancedFeatureSmartTorch = 0X20,
+   DSEnhancedFeatureSmartTorch = 0X10,
    /**
     * Enable all the enhanced features.
     */
-   EnhancedFeatureAll = 0X3F
+   DSEnhancedFeatureAll = NSUIntegerMax
 };
 ```
 >
 ```swift
-public enum EnhancedFeatures : Int{
+public enum EnhancedFeature : UInt{
    /**
     * Enable frame filter feature of the camera enhancer to filter out the low-quality frames.
     */
@@ -102,14 +102,14 @@ public enum EnhancedFeatures : Int{
    /**
     * Enable the camera zoom-in automatically when barcode is far away.
     */
-   autoZoom = 0X10
+   autoZoom = 0X08
    /**
     * Display a torch button when the environment light is low.
     */
-   smartTorch = 0X20
+   smartTorch = 0X10
    /**
     * Enable all the enhanced features.
     */
-   all = 0X3F
+   all = UInt.max
 }
 ```

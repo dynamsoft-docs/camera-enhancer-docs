@@ -40,19 +40,19 @@ typedef NS_ENUM(NSInteger, DSCameraState)
    /**
     * The camera is opening.
     */
-   CameraStateOpening = 0,
+   DSCameraStateOpening = 0,
    /**
     * The camera is opened.
     */
-   CameraStateOpened = 1,
+   DSCameraStateOpened = 1,
    /**
     * The camera is closing.
     */
-   CameraStateClosing = 2,
+   DSCameraStateClosing = 2,
    /**
     * The camera is closed.
     */
-   CameraStateClosed = 3
+   DSCameraStateClosed = 3
 };
 ```
 >

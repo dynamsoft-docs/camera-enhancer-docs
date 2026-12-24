@@ -52,6 +52,8 @@ public @interface EnumDrawingItemMediaType {
    public static final int DIMT_TEXT = 4;
    // The media type of the DrawingItem is line.
    public static final int DIMT_LINE = 8;
+   // The media type of the DrawingItem is arc.
+   public static final int DIMT_ARC = 16;
 }
 ```
 >
@@ -72,7 +74,11 @@ typedef NS_ENUM(NSInteger, DSDrawingItemMediaType) {
    /**
     * The media type of the DrawingItem is line.
     */
-   DSDrawingItemMediaTypeLine = 8
+   DSDrawingItemMediaTypeLine = 8,
+   /**
+    * The media type of the DrawingItem is arc.
+    */
+   DSDrawingItemMediaTypeArc = 16
 };
 ```
 >
@@ -94,5 +100,9 @@ public enum DrawingItemMediaType : Int{
     * The media type of the DrawingItem is line.
     */
    line = 8
+   /**
+    * The media type of the DrawingItem is arc.
+    */
+   arc = 16
 }
 ```

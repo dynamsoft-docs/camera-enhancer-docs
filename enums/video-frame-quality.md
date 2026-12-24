@@ -46,19 +46,19 @@ public @interface EnumVideoFrameQuality {
 ```
 >
 ```objc
-typedef NS_ENUM(NSInteger, DSVideoFrameQuality)
+typedef NS_ENUM(NSInteger, DSFrameQuality)
 {
    /**The frame quality is measured to be high.*/
-   VideoFrameQualityHigh,
+   DSFrameQualityHIGH,
    /**The frame quality is measured to be low.*/
-   VideoFrameQualityLow,
+   DSFrameQualityLOW,
    /**The frame quality is unknown.*/
-   VideoFrameQualityUnknown
+   DSFrameQualityUNKNOWN
 };
 ```
 >
 ```swift
-public enum VideoFrameQuality : Int
+public enum FrameQuality : Int
 {
    /**The frame quality is measured to be high.*/
    high,

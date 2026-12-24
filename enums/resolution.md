@@ -20,7 +20,7 @@ Enumeration `Resolution` describes the resolution.
    >
 >
 ```java
-@IntDef({RESOLUTION_AUTO,RESOLUTION_480P,RESOLUTION_720P,RESOLUTION_1080P,RESOLUTION_2K,RESOLUTION_4K})
+@IntDef({RESOLUTION_AUTO,RESOLUTION_480P,RESOLUTION_720P,RESOLUTION_1080P,RESOLUTION_2K,RESOLUTION_4K,RESOLUTION_MAX})
 @Retention(RetentionPolicy.CLASS)
 public @interface EnumResolution {
    // Auto choose resolution, expected 1080P, if can't choose, choose first lower than 1080P.
@@ -35,6 +35,8 @@ public @interface EnumResolution {
    public static final int RESOLUTION_2K = 4;
    // 4K
    public static final int RESOLUTION_4K = 5;
+   // The maximum supported resolution. Commonly used for photo capturing.
+   public static final int RESOLUTION_MAX = 6;
 }
 ```
 >
@@ -44,23 +46,27 @@ typedef NS_ENUM(NSInteger, DSResolution)
    /**
     * Set the video streaming to the auto selected resolution.
     */
-   ResolutionAuto = 0,
+   DSResolutionAuto = 0,
    /**
     * Set the video streaming to the 480P resolution.
     */
-   Resolution480P = 1,
+   DSResolution480P = 1,
    /**
     * Set the video streaming to the 720P resolution.
     */
-   Resolution720P = 2,
+   DSResolution720P = 2,
    /**
     * Set the video streaming to the 1080P resolution.
     */
-   Resolution1080P = 3,
+   DSResolution1080P = 3,
    /**
     * Set the video streaming to the 4K resolution.
     */
-   Resolution4K = 4
+   DSResolution4K = 4,
+   /**
+    * The maximum supported resolution. Commonly used for photo capturing.
+    */
+   DSResolutionMax = 5
 };
 ```
 >
@@ -86,5 +92,9 @@ public enum Resolution : Int{
     * Set the video streaming to the 4K resolution.
     */
    4K = 4
+   /**
+    * The maximum supported resolution. Commonly used for photo capturing.
+    */
+   max = 5
 }
 ```
