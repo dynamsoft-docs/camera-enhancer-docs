@@ -11,7 +11,7 @@ breadcrumbText: CoordinateBase
 
 # CoordinateBase
 
-Enumeration `CoordinateBase` describes the camera position.
+Enumeration `CoordinateBase` describes the coordinate base.
 
 <div class="sample-code-prefix template2"></div>
    >- Android

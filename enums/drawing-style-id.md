@@ -2,7 +2,7 @@
 layout: default-layout
 title: DrawingStyleId - Dynamsoft Camera Enhancer Enumerations
 description: The enumeration DrawingStyleId of Dynamsoft Camera Enhancer describes the preset DrawingStyle.
-keywords:  DrawingItem, state
+keywords:  DrawingStyle, preset
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true

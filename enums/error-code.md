@@ -109,7 +109,7 @@ enum EnumErrorCode
    EC_STAGE_TYPE_INVALID = -10059,
    /**The image orientation is invalid.*/
    EC_IMAGE_ORIENTATION_INVALID = -10060,
-   /**Complex tempalte can't be converted to simplified settings.*/
+   /**Complex template can't be converted to simplified settings.*/
    EC_CONVERT_COMPLEX_TEMPLATE_ERROR = -10061,
    /**Can't update settings at runtime.*/
    EC_UPDATE_SETTINGS_AT_RUNTIME_FAILED = -10062,
@@ -126,7 +126,7 @@ enum EnumErrorCode
    EC_LICENSE_BUFFER_FAILED = -20002,
    /**Failed to synchronize license info with license server. */
    EC_LICENSE_SYNC_FAILED = -20003,
-   /**Device dose not match with buffer. */
+   /**Device does not match with buffer. */
    EC_DEVICE_NOT_MATCH = -20004,
    /**Failed to bind device. */
    EC_BIND_DEVICE_FAILED = -20005,
@@ -307,7 +307,7 @@ public @interface EnumErrorCode
    public static final int EC_STAGE_TYPE_INVALID = -10059,
    /** The image orientation is invalid. */
    public static final int EC_IMAGE_ORIENTATION_INVALID = -10060,
-   /** Complex tempalte can't be converted to simplified settings. */
+   /** Complex template can't be converted to simplified settings. */
    public static final int EC_CONVERT_COMPLEX_TEMPLATE_ERROR = -10061,
    /** Reject function call while capturing in progress.*/
    public static final int EC_CALL_REJECTED_WHEN_CAPTURING = -10062,
@@ -330,7 +330,7 @@ public @interface EnumErrorCode
    public static final int EC_LICENSE_BUFFER_FAILED = -20002,
    /** Failed to synchronize license info with license server. */
    public static final int EC_LICENSE_SYNC_FAILED = -20003,
-   /** Device dose not match with buffer. */
+   /** Device does not match with buffer. */
    public static final int EC_DEVICE_NOT_MATCH = -20004,
    /** Failed to bind device. */
    public static final int EC_BIND_DEVICE_FAILED = -20005,
@@ -385,7 +385,7 @@ public @interface EnumErrorCode
    public static final int EC_QUADRILATERAL_INVALID = -50057,
    /** -60000~-69999: DCE error code. */
    /**-60000~-69999: DCE error code*/
-   /** The camera module is not exist. */
+   /** The camera module does not exist. */
    public static final int EC_CAMERA_MODULE_NOT_EXIST = -60003;
    /** The camera id does not exist. */
    public static final int EC_CAMERA_ID_NOT_EXIST = -60006;
@@ -396,7 +396,7 @@ public @interface EnumErrorCode
    public static final int EC_PANORAMA_LICENSE_INVALID = -70060,
    /** -80000~-89999: Reserved error code. */
    /**-90000~-99999: DCP error code. */
-   /** The resource path is not exist. */
+   /** The resource path does not exist. */
    public static final int EC_RESOURCE_PATH_NOT_EXIST = -90001,
    /** Failed to load resource. */
    public static final int EC_RESOURCE_LOAD_FAILED = -90002,
@@ -503,7 +503,7 @@ typedef NS_ERROR_ENUM(DSErrorDomain, DSErrorCode) {
    DSErrorCodeStageTypeInvalid                 = -10059,
    /**The image orientation is invalid.*/
    DSErrorCodeImageOrientationInvalid          = -10060,
-   /**Failed to convert complex tempalte to simplified settings.*/
+   /**Failed to convert complex template to simplified settings.*/
    DSErrorCodeConvertComplexTemplateError      = -10061,
    /**Reject function call while capturing in progress.*/
    DSErrorCodeCallRejectedWhenCapturing        = -10062,
@@ -523,11 +523,11 @@ typedef NS_ERROR_ENUM(DSErrorDomain, DSErrorCode) {
    DSErrorCodeHandshakeCodeInvalid             = -20001,
    /**Failed to read or write license cache. */
    DSErrorCodeLicenseBufferFailed              = -20002,
-   /**Falied to synchronize license info wirh license tracking server. */
+   /**Failed to synchronize license info with license tracking server. */
    DSErrorCodeLicenseSyncFailed                = -20003,
    /**Device does not match with license buffer. */
    DSErrorCodeDeviceNotMatch                   = -20004,
-   /**Falied to bind device. */
+   /**Failed to bind device. */
    DSErrorCodeBindDeviceFailed                 = -20005,
    /**Install.*/
    DSErrorCodeInstanceCountOverLimit           = -20008,
@@ -589,7 +589,7 @@ typedef NS_ERROR_ENUM(DSErrorDomain, DSErrorCode) {
    DSErrorCodePanoramaLicenseInvalid           = -70060,
    /** -80000~-89999: Reserved error code. */
    /**-90000~-99999: DCP error code. */
-   /** The resource path is not exist. */
+   /** The resource path does not exist. */
    DSErrorCodeResourcePathNotExist             = -90001,
    /** Failed to load resource. */
    DSErrorCodeResourceLoadFailed               = -90002,
@@ -697,7 +697,7 @@ public enum ErrorCode : Int
    stageTypeInvalid                 = -10059
    /**The image orientation is invalid.*/
    imageOrientationInvalid          = -10060
-   /**Failed to convert complex tempalte to simplified settings.*/
+   /**Failed to convert complex template to simplified settings.*/
    convertComplexTemplateError      = -10061
    /**Reject function call while capturing in progress.*/
    callRejectedWhenCapturing        = -10062
@@ -717,11 +717,11 @@ public enum ErrorCode : Int
    handshakeCodeInvalid             = -20001
    /**Failed to read or write license cache. */
    licenseBufferFailed              = -20002
-   /**Falied to synchronize license info wirh license tracking server. */
+   /**Failed to synchronize license info with license tracking server. */
    licenseSyncFailed                = -20003
    /**Device does not match with license buffer. */
    deviceNotMatch                   = -20004
-   /**Falied to bind device. */
+   /**Failed to bind device. */
    bindDeviceFailed                 = -20005
    /**Install.*/
    instanceCountOverLimit           = -20008
@@ -775,7 +775,7 @@ public enum ErrorCode : Int
    /*The quardrilateral is invalid. */
    quardrilateralInvalid            = -50057
    /** -60000~-69999: DCE error code. */
-   /** The camera module is not exist. */
+   /** The camera module does not exist. */
    cameraModelNotExist              = -60003
    /** The camera id does not exist. */
    cameraIDNotExist                 = -60006
@@ -786,7 +786,7 @@ public enum ErrorCode : Int
    panoramaLicenseInvalid           = -70060
    /** -80000~-89999: Reserved error code. */
    /**-90000~-99999: DCP error code. */
-   /** The resource path is not exist. */
+   /** The resource path does not exist. */
    resourcePathNotExist             = -90001
    /** Failed to load resource. */
    resourceLoadFailed               = -90002

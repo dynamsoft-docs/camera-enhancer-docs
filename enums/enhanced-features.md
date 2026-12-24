@@ -17,7 +17,7 @@ Enumeration `EnhancedFeatures` indicates the advanced features of Dynamsoft Came
 - `Sensor Control`: The sensor filter feature of DCE. By enabling this feature, the frames will be discarded automatically while the device is shaking.
 - `Enhanced Focus`: The enhanced focus feature. DCE will support the camera in triggering auto-focus.
 - `Auto Zoom`: The auto-zoom feature of DCE. By enabling this feature, the camera will automatically zoom in to the interest area.
-- `Smart Torch`: Add a smart torch on the UI. The torch will be hided when the environment brightness is high and displayed when the brightness is low.
+- `Smart Torch`: Add a smart torch on the UI. The torch will be hidden when the environment brightness is high and displayed when the brightness is low.
 
 <div class="sample-code-prefix template2"></div>
    >- JavaScript
@@ -59,7 +59,7 @@ public @interface EnumEnhancedFeatures {
 typedef NS_ENUM(NSInteger, DSEnhancedFeatures)
 {
    /**
-    * Enable frame filter feature of the camera enhancer to make a filter out the low-quality frames.
+    * Enable frame filter feature of the camera enhancer to filter out the low-quality frames.
     */
    EnhancedFeatureFrameFilter = 0X01,
    /**
@@ -88,7 +88,7 @@ typedef NS_ENUM(NSInteger, DSEnhancedFeatures)
 ```swift
 public enum EnhancedFeatures : Int{
    /**
-    * Enable frame filter feature of the camera enhancer to make a filter out the low-quality frames.
+    * Enable frame filter feature of the camera enhancer to filter out the low-quality frames.
     */
    frameFilter = 0X01
    /**

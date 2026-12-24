@@ -23,7 +23,7 @@ The following parameters are advanced parameters for special usages. These param
 
 ## focalLength
 
-Set the fixed focal length with a float value. When this parameter is configured, the other focus methods and parameters will be disbaled and the focal length will be fixed. Users can reset the focalLength to -1 to disable the fixed focus settings. The closer to the 0, the further the focalLength will be.
+Set the fixed focal length with a float value. When this parameter is configured, the other focus methods and parameters will be disabled and the focal length will be fixed. Users can reset the focalLength to -1 to disable the fixed focus settings. The closer to 0, the further the focalLength will be.
 
 **Default Value**
 
@@ -40,7 +40,7 @@ Set the time interval of the auto-focus with an int value.
 
 **Default Value**
 
-The default focus interval is 3000 milliseconds which means the camera will focus once for every 3 seconds.
+The default focus interval is 3000 milliseconds which means the camera will focus once every 3 seconds.
 
 **Range**
 
@@ -52,7 +52,7 @@ The minimum termination time of the auto-focus with an int value.
 
 **Default Value**
 
-The default terminates time is 3000 milliseconds which means the camera will never focus for another time with in 500 miliseconds.
+The default termination time is 3000 milliseconds which means the camera will never focus for another time within 500 milliseconds.
 
 **Range**
 

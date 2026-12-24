@@ -12,7 +12,7 @@ breadcrumbText: License Initialization
 ## Get a trial key
 
 * A time-limited public trial key is available for every new device for the first use of Dynamsoft Camera Enhancer. The public trial key is the default key used in samples. You can also find the public trial key on the following parts of this page.
-* If your free key is expired, please visit <a href="https://www.dynamsoft.com/customer/license/trialLicense?package=mobile&product=dce" target="_blank">Private Trial License Page</a> to get an extension.
+* If your free key has expired, please visit <a href="https://www.dynamsoft.com/customer/license/trialLicense?package=mobile&product=dce" target="_blank">Private Trial License Page</a> to get an extension.
 
 ## Get a full license
 
@@ -22,7 +22,7 @@ breadcrumbText: License Initialization
 
 The following code snippets are using the public trial key to initialize the license. You can replace the public trial key with your own license key.
 
-1. Include `DynamsoftLicense` library.
+1. Include the `DynamsoftLicense` library.
 
 2. Add the following code:
 

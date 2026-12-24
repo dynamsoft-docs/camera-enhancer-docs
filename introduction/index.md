@@ -11,7 +11,7 @@ breadcrumbText: Introduction
 
 # Overview of Dynamsoft Camera Enhancer
 
-Dynamsoft Camera Enhancer (DCE) is an SDK specially designed to enhance camera frame acquisition process. Its basic camera manipulation features can save developers hundreds of lines of code for integrating camera in their applications. However, what make it unique are its advanced features on frame processing which empower the applications to focus only on high-quality frames and achieve high efficiency and accuracy.
+Dynamsoft Camera Enhancer (DCE) is an SDK specially designed to enhance the camera frame acquisition process. Its basic camera manipulation features can save developers hundreds of lines of code for integrating a camera in their applications. However, what makes it unique are its advanced features on frame processing which empower the applications to focus only on high-quality frames and achieve high efficiency and accuracy.
 
 ## Main features
 
@@ -19,7 +19,7 @@ Dynamsoft Camera Enhancer (DCE) is an SDK specially designed to enhance camera f
 
 #### Video Buffer
 
-DCE internally maintains a video buffer, which allows the image processing products to assess the video frames instantly when processing the video streaming. It reduce the time consumption of frame acquisition and improves the stability of video multi-frame processing.
+DCE internally maintains a video buffer, which allows the image processing products to access the video frames instantly when processing the video streaming. It reduces the time consumption of frame acquisition and improves the stability of video multi-frame processing.
 
 The video buffer feature of DCE is inherited from the ImageSourceAdapter (ISA) which is the standard input interface of Dynamsoft Capture Vision (DCV).
 
@@ -32,9 +32,9 @@ There are two kinds of filtering features for you to skip the blurry video frame
 
 By enabling the frame filtering features, you can:
 
-- Prevent the long-time-consumption on processing the blurry image.
-- Improve the accuracy of barcode decoding and text line recognizing.
-- Improve the quality of the normalize document image.
+- Prevent long processing times on blurry images.
+- Improve the accuracy of barcode decoding and text line recognition.
+- Improve the quality of the normalized document image.
 
 > Note:
 > A valid license is required when using this feature.
@@ -43,8 +43,8 @@ By enabling the frame filtering features, you can:
 
 Generally, auto-focus is supported by the majority of mobile devices. The ability to use the system auto-focus is kept when working with DCE so that you don't need to worry about the focus issues. For the low-end devices without auto-focus ability, DCE provides several additional focus modes:
 
-- Continous focus with a user-define interval.
-- Focus when the video frame quality decreased.
+- Continuous focus with a user-defined interval.
+- Focus when the video frame quality decreases.
 - Tap to focus.
 
 > Note:
@@ -52,7 +52,7 @@ Generally, auto-focus is supported by the majority of mobile devices. The abilit
 
 #### Auto Zoom
 
-If the barcode reader is enabled at the same time when DCE is working, we can use the intermediate result of the barcode reader to predetermine the area of interest. DCE will let the camera zoom in to approach the interest area on the occasion that the system did not receive the final result but the intermediate result is available. The zoom factor will be reset if the application decodes on the barcode successfully.
+If the barcode reader is enabled at the same time when DCE is working, we can use the intermediate result of the barcode reader to predetermine the area of interest. DCE will let the camera zoom in to approach the interest area on the occasion that the system did not receive the final result but the intermediate result is available. The zoom factor will be reset if the application decodes the barcode successfully.
 
 <div align="center">
    <p><img src="../assets/auto-zoom.gif" alt="auto-zoom" width="20%" /></p>
@@ -64,14 +64,14 @@ If the barcode reader is enabled at the same time when DCE is working, we can us
 
 #### Smart Torch
 
-The torch light is helpful to support the image processing when the environment light is dark. There are 3 way for DCE powered camera to access the torch light:
+The torch light is helpful to support the image processing when the environment light is dark. There are 3 ways for DCE powered camera to access the torch light:
 
 - Use torch control APIs to turn on/off the torch light.
 - Add a torch button with `setTorchButton`. You can also configure the size, position, and image of the button.
 - Enable the `smart-torch` feature so that the torch button appears only when the environment light is low.
 
 > Note:
-> A valid license is required when using `smart-torch` feature.
+> A valid license is required when using the `smart-torch` feature.
 
 #### Regular Camera Control
 
@@ -94,10 +94,10 @@ In summary,
 
 With these features, users can easily integrate the camera and enable certain features when required so that the rest of the application logic can get high-quality images to process, which results in:
 
-- Speed up on barcode or text reading.
-- Less misreading rate.
-- More convenient timing out system
-- High standard camera control.
+- Faster barcode or text reading.
+- A lower misreading rate.
+- A more convenient timeout system.
+- High-standard camera control.
 
 ### Interactive UI View
 
@@ -111,7 +111,7 @@ Two view classes are available for different usage scenarios.
 
 #### ImageEditorView for single Image Processing
 
-Start from v3.x, `ImageEditorView` is available for users to draw editable UI elements to auxiliary the recognition of the image.
+Starting from v3.x, `ImageEditorView` is available for users to draw editable UI elements to assist the recognition of the image.
 
 - Display the image to process.
 - Visualize the `CapturedResults` on the view with simple code.
@@ -126,14 +126,14 @@ Start from v3.x, `ImageEditorView` is available for users to draw editable UI el
 
 ### Enhanced Video Streaming Processing
 
-DCE aims at improving the user experience on video streaming processing. The camera controlling APIs and the advanced camera features enable users to customize the video source. You can use the focus, zoom, and resolution control to directly improve the video sharpness so that the image processing accuracy will be insured. You can also implement the pre-processings like set a scan region or enable the frame filter so that the image processing libraries will focus on the more valuable image data.
+DCE aims at improving the user experience on video streaming processing. The camera controlling APIs and the advanced camera features enable users to customize the video source. You can use the focus, zoom, and resolution control to directly improve the video sharpness so that the image processing accuracy will be ensured. You can also implement pre-processing, such as setting a scan region or enabling the frame filter, so that the image processing libraries will focus on the more valuable image data.
 
-The DCE views ameliorate the video streaming processing on another aspect. DCE views are able to receive and recognize the results output by Dynamsoft Capture Vision. With the view configuring APIs, you can easily visualize the captured results on the view like highlighting the decoded barcodes or the detected document pages. The views are designed to be interactive. You can use the preset events of DCE UI elements or add your customized events to further improve the experience of your video streaming processing.
+The DCE views improve the video streaming processing in another aspect. DCE views are able to receive and recognize the results output by Dynamsoft Capture Vision. With the view configuring APIs, you can easily visualize the captured results on the view like highlighting the decoded barcodes or the detected document pages. The views are designed to be interactive. You can use the preset events of DCE UI elements or add your customized events to further improve the experience of your video streaming processing.
 
 ### Long-distance decoding
 
-With the help of DCE, users no longer need to manually approach the barcode area when decoding on the barcode that far from the camera. When a barcode area is found but failed to be decoded, DCE enables the camera to zoom in to the barcode area automatically. Once the barcode is decoded successfully, the zoom factor will be restored to the default value.
+With the help of DCE, users no longer need to manually approach the barcode area when decoding on a barcode that is far from the camera. When a barcode area is found but failed to be decoded, DCE enables the camera to zoom in to the barcode area automatically. Once the barcode is decoded successfully, the zoom factor will be restored to the default value.
 
 ### Low-end devices
 
-Bounded up with camera performance, it is always a huge challenge for camera-related applications to perform well on low-end devices. DCE is breaking through these hardware issues by enabling high-standard autofocus and frame filter functions. DCE focus APIs enable users to apply high-standard focus settings, which help the devices to capture higher standard images. In the meanwhile, the frame filter pattern of DCE enables the application to skip processing the low-quality frames.
+Limited by camera performance, it is always a huge challenge for camera-related applications to perform well on low-end devices. DCE is breaking through these hardware issues by enabling high-standard autofocus and frame filter functions. DCE focus APIs enable users to apply high-standard focus settings, which help the devices to capture higher standard images. Meanwhile, the frame filter pattern of DCE enables the application to skip processing the low-quality frames.
